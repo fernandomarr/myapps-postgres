@@ -1,0 +1,2 @@
+# Este arquivo mantém o diretório versions no git
+# Os arquivos de migração serão criados automaticamente pelo Alembic

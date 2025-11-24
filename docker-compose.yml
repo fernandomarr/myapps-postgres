@@ -1,0 +1,113 @@
+version: '3.8'
+
+services:
+  # =============================================================================
+  # PostgreSQL Database
+  # =============================================================================
+  postgres:
+    image: postgres:16-alpine
+    container_name: alpha-contacts-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: alpha_contacts
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - alpha-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # =============================================================================
+  # API Application
+  # =============================================================================
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: alpha-contacts-api
+    environment:
+      # Aplicação
+      APP_NAME: alpha-contacts
+      APP_VERSION: 1.0.0
+      APP_ENV: development
+      DEBUG: "true"
+
+      # Servidor
+      HOST: 0.0.0.0
+      PORT: 8000
+
+      # Banco de dados
+      DATABASE_URL: postgresql://postgres:postgres@postgres:5432/alpha_contacts
+      DATABASE_ECHO: "false"
+
+      # Logging
+      LOG_LEVEL: INFO
+
+      # CORS
+      CORS_ORIGINS: '["http://localhost:3000", "http://localhost:8000"]'
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./logs:/app/logs
+    networks:
+      - alpha-network
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    command: >
+      sh -c "
+        echo 'Aguardando banco de dados...' &&
+        sleep 5 &&
+        echo 'Aplicando migrações...' &&
+        alembic upgrade head &&
+        echo 'Iniciando aplicação...' &&
+        uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+      "
+
+  # =============================================================================
+  # PgAdmin (Opcional - Interface web para PostgreSQL)
+  # =============================================================================
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: alpha-contacts-pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@admin.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+      PGADMIN_CONFIG_SERVER_MODE: 'False'
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    networks:
+      - alpha-network
+    depends_on:
+      - postgres
+    restart: unless-stopped
+    profiles:
+      - tools  # Só inicia se especificado: docker-compose --profile tools up
+
+# =============================================================================
+# Networks
+# =============================================================================
+networks:
+  alpha-network:
+    driver: bridge
+    name: alpha-contacts-network
+
+# =============================================================================
+# Volumes
+# =============================================================================
+volumes:
+  postgres_data:
+    name: alpha-contacts-postgres-data
+  pgadmin_data:
+    name: alpha-contacts-pgadmin-data

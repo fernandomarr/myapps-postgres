@@ -1,0 +1,256 @@
+2025-11-24 00:03:09 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 00:03:09 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 00:03:09 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 00:03:09 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 00:03:09 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 00:03:09 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 00:03:09 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 00:03:09 | ERROR    | main:lifespan:38 - FALHA ao conectar com banco de dados
+2025-11-24 00:05:33 | INFO     | app.services.contact_service:create_contact:58 - Criando novo contato: Fernando Marra
+2025-11-24 00:05:33 | ERROR    | app.api.v1.controllers.contacts_controller:create_contact:80 - Erro inesperado ao criar contato: (psycopg2.errors.UndefinedTable) relation "tbl_alpha_contacts" does not exist
+LINE 3: FROM tbl_alpha_contacts 
+             ^
+
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT tbl_alpha_contacts.sys_id AS tbl_alpha_contacts_sys_id, tbl_alpha_contacts.name AS tbl_alpha_contacts_name, tbl_alpha_contacts.phone AS tbl_alpha_contacts_phone, tbl_alpha_contacts.email AS tbl_alpha_contacts_email, tbl_alpha_contacts.created_at AS tbl_alpha_contacts_created_at, tbl_alpha_contacts.updated_at AS tbl_alpha_contacts_updated_at 
+FROM tbl_alpha_contacts 
+WHERE tbl_alpha_contacts.email = %(email_1)s) AS anon_1]
+[parameters: {'email_1': 'fernando.marra@livelo.com.br'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-11-24 00:08:17 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 00:08:17 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 00:08:17 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 00:23:35 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 00:23:35 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 00:23:35 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 00:23:35 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 00:23:35 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 00:23:35 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 00:23:35 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 00:23:35 | ERROR    | main:lifespan:38 - FALHA ao conectar com banco de dados
+2025-11-24 00:25:14 | INFO     | app.services.contact_service:create_contact:58 - Criando novo contato: Fernando Marra
+2025-11-24 00:25:14 | ERROR    | app.api.v1.controllers.contacts_controller:create_contact:80 - Erro inesperado ao criar contato: (psycopg2.errors.UndefinedTable) relation "tbl_alpha_contacts" does not exist
+LINE 3: FROM tbl_alpha_contacts 
+             ^
+
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT tbl_alpha_contacts.sys_id AS tbl_alpha_contacts_sys_id, tbl_alpha_contacts.name AS tbl_alpha_contacts_name, tbl_alpha_contacts.phone AS tbl_alpha_contacts_phone, tbl_alpha_contacts.email AS tbl_alpha_contacts_email, tbl_alpha_contacts.created_at AS tbl_alpha_contacts_created_at, tbl_alpha_contacts.updated_at AS tbl_alpha_contacts_updated_at 
+FROM tbl_alpha_contacts 
+WHERE tbl_alpha_contacts.email = %(email_1)s) AS anon_1]
+[parameters: {'email_1': 'fernando.marra@livelo.com.br'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-11-24 00:25:38 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 00:25:38 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 00:25:38 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 00:43:52 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 00:43:52 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 00:43:52 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 00:43:52 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 00:43:52 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 00:43:52 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 00:43:52 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 00:43:52 | ERROR    | main:lifespan:38 - FALHA ao conectar com banco de dados
+2025-11-24 00:44:11 | INFO     | app.services.contact_service:create_contact:58 - Criando novo contato: João Silva
+2025-11-24 00:44:11 | ERROR    | app.api.v1.controllers.contacts_controller:create_contact:80 - Erro inesperado ao criar contato: (psycopg2.errors.UndefinedTable) relation "tbl_alpha_contacts" does not exist
+LINE 3: FROM tbl_alpha_contacts 
+             ^
+
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT tbl_alpha_contacts.sys_id AS tbl_alpha_contacts_sys_id, tbl_alpha_contacts.name AS tbl_alpha_contacts_name, tbl_alpha_contacts.phone AS tbl_alpha_contacts_phone, tbl_alpha_contacts.email AS tbl_alpha_contacts_email, tbl_alpha_contacts.created_at AS tbl_alpha_contacts_created_at, tbl_alpha_contacts.updated_at AS tbl_alpha_contacts_updated_at 
+FROM tbl_alpha_contacts 
+WHERE tbl_alpha_contacts.email = %(email_1)s) AS anon_1]
+[parameters: {'email_1': 'joao.silva@example.com'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-11-24 00:47:07 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 00:47:07 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 00:47:07 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 00:48:18 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 00:48:18 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 00:48:18 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 00:48:18 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 00:48:18 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 00:48:18 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 00:48:18 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 00:48:18 | ERROR    | main:lifespan:38 - FALHA ao conectar com banco de dados
+2025-11-24 00:49:48 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 00:49:48 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 00:49:48 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 00:58:32 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 00:58:32 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 00:58:32 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 00:58:32 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 00:58:32 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 00:58:32 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 00:58:32 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 00:58:32 | ERROR    | main:lifespan:38 - FALHA ao conectar com banco de dados
+2025-11-24 01:12:27 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:12:27 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:12:27 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:14:50 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:14:50 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:14:50 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:14:50 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:14:50 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:14:50 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:14:50 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:14:50 | ERROR    | main:lifespan:38 - FALHA ao conectar com banco de dados
+2025-11-24 01:26:56 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:26:56 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:26:56 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:28:03 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:28:03 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:28:03 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:28:03 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:28:03 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:28:03 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:28:03 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:28:03 | ERROR    | main:lifespan:38 - FALHA ao conectar com banco de dados
+2025-11-24 01:28:12 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:28:12 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:28:12 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:30:08 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:30:08 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:30:08 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:30:08 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:30:08 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:30:08 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:30:08 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:30:08 | ERROR    | main:lifespan:38 - FALHA ao conectar com banco de dados
+2025-11-24 01:32:09 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:32:09 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:32:09 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:33:38 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:33:38 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:33:38 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:33:38 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:33:38 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:33:38 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:33:38 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:33:38 | ERROR    | main:lifespan:38 - FALHA ao conectar com banco de dados
+2025-11-24 01:40:54 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:40:54 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:40:54 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:41:09 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:41:09 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:41:09 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:41:09 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:41:09 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:41:09 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:41:09 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:41:09 | ERROR    | main:lifespan:38 - FALHA ao conectar com banco de dados
+2025-11-24 01:45:55 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:45:55 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:45:55 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:45:56 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:45:56 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:45:56 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:45:56 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:45:56 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:45:56 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:45:56 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:45:56 | SUCCESS  | main:lifespan:36 - Conexão com banco de dados estabelecida com sucesso
+2025-11-24 01:47:30 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:47:30 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:47:30 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:47:31 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:47:31 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:47:31 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:47:31 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:47:31 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:47:31 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:47:31 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:47:31 | SUCCESS  | main:lifespan:36 - Conexão com banco de dados estabelecida com sucesso
+2025-11-24 01:49:14 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:49:14 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:49:14 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:49:15 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:49:15 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:49:15 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:49:15 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:49:15 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:49:15 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:49:15 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:49:15 | SUCCESS  | main:lifespan:36 - Conexão com banco de dados estabelecida com sucesso
+2025-11-24 01:50:14 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:50:14 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:50:14 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:50:15 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:50:15 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:50:15 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:50:15 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:50:15 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:50:15 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:50:15 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:50:15 | SUCCESS  | main:lifespan:36 - Conexão com banco de dados estabelecida com sucesso
+2025-11-24 01:51:25 | INFO     | app.services.contact_service:create_contact:58 - Criando novo contato: Fernando de Lima Marra
+2025-11-24 01:51:25 | ERROR    | app.api.v1.controllers.contacts_controller:create_contact:80 - Erro inesperado ao criar contato: (psycopg2.errors.UndefinedTable) relation "tbl_alpha_contacts" does not exist
+LINE 3: FROM tbl_alpha_contacts 
+             ^
+
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT tbl_alpha_contacts.sys_id AS tbl_alpha_contacts_sys_id, tbl_alpha_contacts.name AS tbl_alpha_contacts_name, tbl_alpha_contacts.phone AS tbl_alpha_contacts_phone, tbl_alpha_contacts.email AS tbl_alpha_contacts_email, tbl_alpha_contacts.created_at AS tbl_alpha_contacts_created_at, tbl_alpha_contacts.updated_at AS tbl_alpha_contacts_updated_at 
+FROM tbl_alpha_contacts 
+WHERE tbl_alpha_contacts.email = %(email_1)s) AS anon_1]
+[parameters: {'email_1': 'fernando.marra@livelo.com.br'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-11-24 01:53:30 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:53:30 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:53:30 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:54:13 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:54:13 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:54:13 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:54:13 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:54:13 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:54:13 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:54:13 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:54:13 | SUCCESS  | main:lifespan:36 - Conexão com banco de dados estabelecida com sucesso
+2025-11-24 01:54:24 | INFO     | app.services.contact_service:create_contact:58 - Criando novo contato: Fernando de Lima Marra
+2025-11-24 01:54:24 | ERROR    | app.api.v1.controllers.contacts_controller:create_contact:80 - Erro inesperado ao criar contato: (psycopg2.errors.UndefinedTable) relation "tbl_alpha_contacts" does not exist
+LINE 3: FROM tbl_alpha_contacts 
+             ^
+
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT tbl_alpha_contacts.sys_id AS tbl_alpha_contacts_sys_id, tbl_alpha_contacts.name AS tbl_alpha_contacts_name, tbl_alpha_contacts.phone AS tbl_alpha_contacts_phone, tbl_alpha_contacts.email AS tbl_alpha_contacts_email, tbl_alpha_contacts.created_at AS tbl_alpha_contacts_created_at, tbl_alpha_contacts.updated_at AS tbl_alpha_contacts_updated_at 
+FROM tbl_alpha_contacts 
+WHERE tbl_alpha_contacts.email = %(email_1)s) AS anon_1]
+[parameters: {'email_1': 'fernando.marra@livelo.com.br'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-11-24 01:55:14 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:55:14 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:55:14 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 01:56:04 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 01:56:04 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 01:56:04 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 01:56:04 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 01:56:04 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 01:56:04 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 01:56:04 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 01:56:04 | SUCCESS  | main:lifespan:36 - Conexão com banco de dados estabelecida com sucesso
+2025-11-24 01:56:25 | INFO     | app.services.contact_service:create_contact:58 - Criando novo contato: Fernando de Lima Marra
+2025-11-24 01:56:25 | ERROR    | app.api.v1.controllers.contacts_controller:create_contact:80 - Erro inesperado ao criar contato: (psycopg2.errors.UndefinedTable) relation "tbl_alpha_contacts" does not exist
+LINE 3: FROM tbl_alpha_contacts 
+             ^
+
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT tbl_alpha_contacts.sys_id AS tbl_alpha_contacts_sys_id, tbl_alpha_contacts.name AS tbl_alpha_contacts_name, tbl_alpha_contacts.phone AS tbl_alpha_contacts_phone, tbl_alpha_contacts.email AS tbl_alpha_contacts_email, tbl_alpha_contacts.created_at AS tbl_alpha_contacts_created_at, tbl_alpha_contacts.updated_at AS tbl_alpha_contacts_updated_at 
+FROM tbl_alpha_contacts 
+WHERE tbl_alpha_contacts.email = %(email_1)s) AS anon_1]
+[parameters: {'email_1': 'fernando.marra@livelo.com.br'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-11-24 01:58:56 | INFO     | main:lifespan:43 - ================================================================================
+2025-11-24 01:58:56 | INFO     | main:lifespan:44 - Encerrando alpha-contacts
+2025-11-24 01:58:56 | INFO     | main:lifespan:45 - ================================================================================
+2025-11-24 02:00:58 | INFO     | app.core.logging_config:setup_logging:67 - Logging configurado - Nível: INFO | Ambiente: development
+2025-11-24 02:00:58 | INFO     | main:<module>:180 - Aplicação alpha-contacts configurada com sucesso
+2025-11-24 02:00:58 | INFO     | main:<module>:181 - Documentação disponível em: http://0.0.0.0:8000/docs
+2025-11-24 02:00:58 | INFO     | main:lifespan:29 - ================================================================================
+2025-11-24 02:00:58 | INFO     | main:lifespan:30 - Iniciando alpha-contacts v1.0.0
+2025-11-24 02:00:58 | INFO     | main:lifespan:31 - Ambiente: development
+2025-11-24 02:00:58 | INFO     | main:lifespan:32 - ================================================================================
+2025-11-24 02:00:58 | SUCCESS  | main:lifespan:36 - Conexão com banco de dados estabelecida com sucesso
+2025-11-24 02:01:05 | INFO     | app.services.contact_service:create_contact:58 - Criando novo contato: Fernando de Lima Marra
+2025-11-24 02:01:05 | INFO     | app.services.contact_service:create_contact:68 - Contato criado com sucesso - ID: ae2c5ff7-198c-4be2-8dd3-0f723b2342d1
+2025-11-24 02:01:05 | INFO     | app.api.v1.controllers.contacts_controller:create_contact:71 - Contato criado via API - ID: ae2c5ff7-198c-4be2-8dd3-0f723b2342d1
+2025-11-24 02:01:35 | INFO     | app.services.contact_service:search_contacts_by_name:168 - Buscando contatos por nome: 'Fernando'
+2025-11-24 02:01:35 | INFO     | app.services.contact_service:search_contacts_by_name:172 - Encontrados 1 contatos com nome contendo 'Fernando'
+2025-11-24 02:01:35 | INFO     | app.api.v1.controllers.contacts_controller:search_contacts:172 - Busca de contatos via API - Query: 'Fernando', Encontrados: 1
