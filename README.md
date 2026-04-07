@@ -751,3 +751,5 @@ Para reportar bugs ou solicitar funcionalidades, abra uma issue no repositório.
 ---
 
 **Desenvolvido com ❤️ usando FastAPI e Clean Architecture**
+
+PROJETO UTILIZADO PARA BANCO DE DADOS RELACIONAL
